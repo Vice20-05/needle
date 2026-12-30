@@ -8,6 +8,10 @@ Needle is an Android player for the music files on your phone. No ads, no accoun
 
 *These three themes were made for this page. The songs, bands and covers are made up.*
 
+## Download
+
+Get the newest APK from [Releases](https://github.com/Vice20-05/needle/releases/latest) and open it on your phone. You need Android 12 or newer. Android will ask you to allow installing from your browser or file manager, and may warn you because Needle isn't from the Play Store.
+
 ## Make it yours
 
 The theme editor is built into the app. Start from one of your images or from a built-in theme, then change:
