@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.superpowers/
+*.jks
+keystore.properties
+.kotlin/
+.idea/
+docs/mood-boards/
+dist/
